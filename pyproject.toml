@@ -18,7 +18,7 @@ classifiers = [
 ]
 dependencies = [
   "typer==0.29.3",
-  "pyyaml==6.0.3"
+  "pyyaml==6.0.4"
 ]
 
 [project.urls]
